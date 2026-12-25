@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "type": "date",
+  "data": {
+    "id": "picnic",
+    "title": "An Afternoon Without Duties",
+    "location": "garden",
+    "minimum_affection": 2,
+    "lines": [
+      {
+        "speaker": "artoria",
+        "text": "The garden is peaceful. I brought sandwiches."
+      },
+      {
+        "speaker": "artoria",
+        "text": "I confess I have been looking forward to this."
+      }
+    ],
+    "choices": [
+      {
+        "text": "Take a walk together.",
+        "response": "I would enjoy that very much.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "text": "Stay and enjoy the picnic.",
+        "response": "An excellent suggestion.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 2
+          }
+        ]
+      }
+    ]
+  }
+}
