@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "type": "conversation",
+  "data": {
+    "id": "king",
+    "title": "A King Without a Kingdom",
+    "location": "garden",
+    "minimum_affection": 0,
+    "lines": [
+      {
+        "speaker": "artoria",
+        "text": "In Britain, every hour belonged to my people."
+      },
+      {
+        "speaker": "artoria",
+        "text": "Here, I find myself with an afternoon and no orders. What would you do?"
+      }
+    ],
+    "choices": [
+      {
+        "text": "Spend it with someone you trust.",
+        "response": "Then perhaps you would accompany me.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "text": "Find another duty.",
+        "response": "A familiar answer, though perhaps not the one I need.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 0
+          }
+        ]
+      }
+    ]
+  }
+}
