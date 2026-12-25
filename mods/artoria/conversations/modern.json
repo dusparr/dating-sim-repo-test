@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "type": "conversation",
+  "data": {
+    "id": "modern",
+    "title": "The Pleasures of Modern Life",
+    "location": "cafe",
+    "minimum_affection": 0,
+    "lines": [
+      {
+        "speaker": "artoria",
+        "text": "This menu is remarkably extensive."
+      },
+      {
+        "speaker": "artoria",
+        "text": "Would it be improper to order a second helping?"
+      }
+    ],
+    "choices": [
+      {
+        "text": "Order whatever you like.",
+        "response": "Then I shall try the cake as well.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "text": "We could share dessert.",
+        "response": "A sensible arrangement. Thank you.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 1
+          }
+        ]
+      }
+    ]
+  }
+}
