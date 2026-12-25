@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "type": "conversation",
+  "data": {
+    "id": "duty",
+    "title": "Duty and Desire",
+    "location": "kabukicho",
+    "minimum_affection": 2,
+    "lines": [
+      {
+        "speaker": "artoria",
+        "text": "I once thought happiness was a reward for others, not for myself."
+      },
+      {
+        "speaker": "artoria",
+        "text": "Do you believe a king may choose an ordinary life?"
+      }
+    ],
+    "choices": [
+      {
+        "text": "You deserve a choice too.",
+        "response": "I would like to learn how to make it.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "text": "Only you can decide.",
+        "response": "Then I must give it careful thought.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 1
+          }
+        ]
+      }
+    ]
+  }
+}
