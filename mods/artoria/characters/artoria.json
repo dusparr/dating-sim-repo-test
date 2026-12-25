@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "type": "character",
+  "data": {
+    "id": "artoria",
+    "name": "Artoria Pendragon",
+    "adult": true,
+    "portraits": {
+      "neutral": "assets/neutral.png",
+      "happy": "assets/happy.png",
+      "serious": "assets/serious.png"
+    }
+  }
+}
