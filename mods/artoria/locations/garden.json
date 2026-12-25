@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "type": "location",
+  "data": {
+    "id": "garden",
+    "name": "Shinjuku Gyoen",
+    "parent": "shinjuku",
+    "background": "assets/garden.png"
+  }
+}
