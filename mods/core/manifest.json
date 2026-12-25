@@ -1,0 +1,10 @@
+{
+  "id": "fixture.core",
+  "version": "1.0.0",
+  "engine": ">=0.1.0 <1.0.0",
+  "dependencies": [],
+  "conflicts": [],
+  "provides": [
+    "fixture.social"
+  ]
+}
