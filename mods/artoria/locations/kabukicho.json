@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "type": "location",
+  "data": {
+    "id": "kabukicho",
+    "name": "Kabukicho",
+    "parent": "shinjuku",
+    "background": "assets/kabukicho.png"
+  }
+}
