@@ -28,6 +28,11 @@
       "id": "fixture.conflict",
       "repository": "dusparr/dating-sim-repo-test",
       "manifest": "mods/conflict/manifest.json"
+    },
+    {
+      "id": "fixture.artoria",
+      "repository": "dusparr/dating-sim-repo-test",
+      "manifest": "mods/artoria/manifest.json"
     }
   ]
 }
