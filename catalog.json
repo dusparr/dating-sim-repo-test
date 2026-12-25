@@ -13,5 +13,21 @@
       "path": "catalog.json"
     }
   ],
-  "mods": []
+  "mods": [
+    {
+      "id": "fixture.core",
+      "repository": "dusparr/dating-sim-repo-test",
+      "manifest": "mods/core/manifest.json"
+    },
+    {
+      "id": "fixture.extension",
+      "repository": "dusparr/dating-sim-repo-test",
+      "manifest": "mods/social/manifest.json"
+    },
+    {
+      "id": "fixture.conflict",
+      "repository": "dusparr/dating-sim-repo-test",
+      "manifest": "mods/conflict/manifest.json"
+    }
+  ]
 }
