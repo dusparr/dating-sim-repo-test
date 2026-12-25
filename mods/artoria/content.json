@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "artoria",
+    "name": "Artoria Pendragon",
+    "adult": true,
+    "portraits": {
+      "neutral": "assets/neutral.png",
+      "happy": "assets/happy.png",
+      "serious": "assets/serious.png"
+    }
+  },
+  "main_location": {
+    "id": "shinjuku",
+    "name": "Shinjuku, Tokyo, Japan",
+    "background": "assets/shinjuku.png"
+  },
+  "locations": [
+    {
+      "id": "garden",
+      "name": "Shinjuku Gyoen",
+      "parent": "shinjuku",
+      "background": "assets/garden.png"
+    },
+    {
+      "id": "cafe",
+      "name": "Shinjuku café",
+      "parent": "shinjuku",
+      "background": "assets/cafe.png"
+    },
+    {
+      "id": "kabukicho",
+      "name": "Kabukicho",
+      "parent": "shinjuku",
+      "background": "assets/kabukicho.png"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "king",
+      "title": "A King Without a Kingdom",
+      "location": "garden",
+      "minimum_affection": 0,
+      "lines": [
+        {
+          "speaker": "artoria",
+          "text": "In Britain, every hour belonged to my people."
+        },
+        {
+          "speaker": "artoria",
+          "text": "Here, I find myself with an afternoon and no orders. What would you do?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Spend it with someone you trust.",
+          "response": "Then perhaps you would accompany me.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "text": "Find another duty.",
+          "response": "A familiar answer, though perhaps not the one I need.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern",
+      "title": "The Pleasures of Modern Life",
+      "location": "cafe",
+      "minimum_affection": 0,
+      "lines": [
+        {
+          "speaker": "artoria",
+          "text": "This menu is remarkably extensive."
+        },
+        {
+          "speaker": "artoria",
+          "text": "Would it be improper to order a second helping?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Order whatever you like.",
+          "response": "Then I shall try the cake as well.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "text": "We could share dessert.",
+          "response": "A sensible arrangement. Thank you.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duty",
+      "title": "Duty and Desire",
+      "location": "kabukicho",
+      "minimum_affection": 2,
+      "lines": [
+        {
+          "speaker": "artoria",
+          "text": "I once thought happiness was a reward for others, not for myself."
+        },
+        {
+          "speaker": "artoria",
+          "text": "Do you believe a king may choose an ordinary life?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "You deserve a choice too.",
+          "response": "I would like to learn how to make it.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "text": "Only you can decide.",
+          "response": "Then I must give it careful thought.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "id": "picnic",
+      "title": "An Afternoon Without Duties",
+      "location": "garden",
+      "minimum_affection": 2,
+      "lines": [
+        {
+          "speaker": "artoria",
+          "text": "The garden is peaceful. I brought sandwiches."
+        },
+        {
+          "speaker": "artoria",
+          "text": "I confess I have been looking forward to this."
+        }
+      ],
+      "choices": [
+        {
+          "text": "Take a walk together.",
+          "response": "I would enjoy that very much.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "text": "Stay and enjoy the picnic.",
+          "response": "An excellent suggestion.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lights",
+      "title": "The Lights of Tokyo",
+      "location": "kabukicho",
+      "minimum_affection": 5,
+      "lines": [
+        {
+          "speaker": "artoria",
+          "text": "Dinner was splendid. Shall we walk a little longer?"
+        },
+        {
+          "speaker": "artoria",
+          "text": "The city looks quite different when one has nowhere urgent to be."
+        }
+      ],
+      "choices": [
+        {
+          "text": "Offer your hand.",
+          "response": "Very well. Let us take the longer road home.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "text": "Suggest visiting the arcade.",
+          "response": "A contest? I accept.",
+          "actions": [
+            {
+              "op": "add",
+              "key": "fixture.artoria.affection",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
