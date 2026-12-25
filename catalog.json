@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "Test catalog",
+  "sources": [
+    {
+      "type": "catalog",
+      "repository": "dusparr/dating-sim-repo-test",
+      "path": "catalog.json"
+    },
+    {
+      "type": "catalog",
+      "repository": "dusparr/dating-sim-github-locations",
+      "path": "catalog.json"
+    }
+  ],
+  "mods": []
+}
