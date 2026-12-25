@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "type": "date",
+  "data": {
+    "id": "lights",
+    "title": "The Lights of Tokyo",
+    "location": "kabukicho",
+    "minimum_affection": 5,
+    "lines": [
+      {
+        "speaker": "artoria",
+        "text": "Dinner was splendid. Shall we walk a little longer?"
+      },
+      {
+        "speaker": "artoria",
+        "text": "The city looks quite different when one has nowhere urgent to be."
+      }
+    ],
+    "choices": [
+      {
+        "text": "Offer your hand.",
+        "response": "Very well. Let us take the longer road home.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "text": "Suggest visiting the arcade.",
+        "response": "A contest? I accept.",
+        "actions": [
+          {
+            "op": "add",
+            "key": "fixture.artoria.affection",
+            "value": 2
+          }
+        ]
+      }
+    ]
+  }
+}
